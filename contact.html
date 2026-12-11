@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отзывы — trulyfie трюфель</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">trulyfie трюфель</a>
+  <button id="menuBtn" class="icon-btn menu-btn" aria-label="Меню" aria-expanded="false">Меню</button>
+  <nav id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="works.html">Работы</a><a href="blender.html">Blender</a><a href="figma.html">Figma</a><a href="ux.html">UX/UI</a><a href="tech.html">HTML и CSS</a><a href="contact.html" aria-current="page">Отзывы</a></nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Сменить тему">Тема</button>
+</header>
+<main>
+<section>
+  <h1>Оставьте отзыв</h1>
+  <div class="two-col">
+    <form id="form" novalidate>
+      <label>Имя *<input name="name" type="text" required minlength="2" maxlength="40" autocomplete="name"></label>
+      <label>Тема *
+        <select name="topic" required><option value="">Выберите тему</option><option>Работы</option><option>Дизайн</option><option>Другое</option></select>
+      </label>
+      <label>Сообщение *<textarea name="message" required minlength="5" maxlength="500" rows="4"></textarea></label>
+      <label>Почта (необязательно, не показывается на сайте)<input name="email" type="email" autocomplete="email"></label>
+      <button class="btn" type="submit">Отправить отзыв</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <div>
+      <div class="tools"><h3>Отзывы</h3><select id="sort" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="old">Сначала старые</option></select></div>
+      <p id="msgCount" class="muted"></p>
+      <ul id="msgList" class="msgs"></ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <p>trulyfie трюфель, группа WD-2-135, 2026</p>
+  <p>Учебный проект</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

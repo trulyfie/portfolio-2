@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML и CSS — trulyfie трюфель</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">trulyfie трюфель</a>
+  <button id="menuBtn" class="icon-btn menu-btn" aria-label="Меню" aria-expanded="false">Меню</button>
+  <nav id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="works.html">Работы</a><a href="blender.html">Blender</a><a href="figma.html">Figma</a><a href="ux.html">UX/UI</a><a href="tech.html" aria-current="page">HTML и CSS</a><a href="contact.html">Отзывы</a></nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Сменить тему">Тема</button>
+</header>
+<main>
+<section>
+  <h1>Использованные HTML и CSS</h1>
+  <div class="table-wrap"><table>
+    <caption>HTML-элементы</caption>
+    <thead><tr><th>Элемент</th><th>Для чего</th><th>Где на сайте</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;header&gt;</code></td><td>Шапка сайта</td><td>Меню сверху</td></tr>
+      <tr><td><code>&lt;nav&gt;</code></td><td>Блок навигации</td><td>Ссылки на страницы</td></tr>
+      <tr><td><code>&lt;section&gt;</code></td><td>Смысловой раздел</td><td>Содержимое страницы</td></tr>
+      <tr><td><code>&lt;article&gt;</code></td><td>Самостоятельный блок</td><td>Карточки работ</td></tr>
+      <tr><td><code>&lt;h1&gt;–&lt;h3&gt;</code></td><td>Заголовки по уровням</td><td>Имя, страницы, карточки</td></tr>
+      <tr><td><code>&lt;img&gt;</code></td><td>Изображение</td><td>Модели и экраны</td></tr>
+      <tr><td><code>&lt;table&gt;</code></td><td>Таблица данных</td><td>Эта страница</td></tr>
+      <tr><td><code>&lt;form&gt;</code></td><td>Отправка данных</td><td>Форма отзыва</td></tr>
+      <tr><td><code>&lt;button&gt;</code></td><td>Действие по клику</td><td>Фильтры, тема</td></tr>
+      <tr><td><code>&lt;footer&gt;</code></td><td>Подвал</td><td>Автор и группа</td></tr>
+    </tbody></table></div>
+  <div class="table-wrap"><table>
+    <caption>CSS-свойства</caption>
+    <thead><tr><th>Свойство</th><th>За что отвечает</th><th>Эффект на сайте</th></tr></thead>
+    <tbody>
+      <tr><td><code>display: grid</code></td><td>Сетка</td><td>Форма и отзывы в две колонки</td></tr>
+      <tr><td><code>display: flex</code></td><td>Гибкая строка</td><td>Шапка и фильтры</td></tr>
+      <tr><td><code>gap</code></td><td>Расстояние между блоками</td><td>Воздух между элементами</td></tr>
+      <tr><td><code>padding</code></td><td>Внутренний отступ</td><td>Текст не прилипает к краям</td></tr>
+      <tr><td><code>border-radius</code></td><td>Скругление углов</td><td>Мягкие карточки, кнопки и поля</td></tr>
+      <tr><td><code>position: sticky</code></td><td>Прилипание</td><td>Шапка остаётся сверху</td></tr>
+      <tr><td><code>var(--...)</code></td><td>Переменные</td><td>Светлая и тёмная тема</td></tr>
+      <tr><td><code>transition</code></td><td>Плавность</td><td>Наведение на кнопки</td></tr>
+      <tr><td><code>@media</code></td><td>Адаптивность</td><td>Меню на смартфоне</td></tr>
+      <tr><td><code>font-weight</code></td><td>Толщина шрифта</td><td>Начертания заголовков и текста</td></tr>
+    </tbody></table></div>
+</section>
+</main>
+<footer>
+  <p>trulyfie трюфель, группа WD-2-135, 2026</p>
+  <p>Учебный проект</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

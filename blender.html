@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender — trulyfie трюфель</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">trulyfie трюфель</a>
+  <button id="menuBtn" class="icon-btn menu-btn" aria-label="Меню" aria-expanded="false">Меню</button>
+  <nav id="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="works.html">Работы</a><a href="blender.html" aria-current="page">Blender</a><a href="figma.html">Figma</a><a href="ux.html">UX/UI</a><a href="tech.html">HTML и CSS</a><a href="contact.html">Отзывы</a></nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Сменить тему">Тема</button>
+</header>
+<main>
+<section>
+  <h1>Работы в Blender</h1>
+  <article class="card">
+    <h3>Кружка с блюцем</h3>
+    <p>Гладкая модель кружки с ручкой и блюцем.</p>
+    <p><strong>Инструменты:</strong> Cylinder, Torus, Extrude, Inset, Loop Cut, Subdivision Surface</p>
+    <p><strong>Этапы:</strong> цилиндр, углубление внутрь, ручка из тора, блюце, сглаживание, материал</p>
+    <img src="img/blender-kruzhka.png" alt="Кружка с блюцем, готовая работа" width="480" height="270" onerror="this.hidden=true">
+  </article>
+  <article class="card">
+    <h3>Композиция из нескольких объектов</h3>
+    <p>Сцена из четырёх объектов, соединённых и вырезанных друг из друга.</p>
+    <p><strong>Инструменты:</strong> Join, Boolean (Union и Difference), смена точки origin</p>
+    <p><strong>Этапы:</strong> расстановка объектов, выбор способа объединения, проверка формы</p>
+    <img src="img/blender-composition.png" alt="Композиция из нескольких объектов, готовая работа" width="480" height="270" onerror="this.hidden=true">
+  </article>
+  <article class="card">
+    <h3>Модели с модификаторами</h3>
+    <p>Простые фигуры, преобразованные модификаторами.</p>
+    <p><strong>Инструменты:</strong> Subdivision Surface, Mirror, Array, Bevel</p>
+    <p><strong>Этапы:</strong> базовая форма, подбор модификаторов, настройка параметров</p>
+    <img src="img/blender-modifiers.png" alt="Модели с модификаторами, готовая работа" width="480" height="270" onerror="this.hidden=true">
+  </article>
+  <article class="card">
+    <h3>Материалы и цвет</h3>
+    <p>Те же модели с подобранными материалами.</p>
+    <p><strong>Инструменты:</strong> Principled BSDF, цвет, шероховатость, металличность</p>
+    <p><strong>Этапы:</strong> выбор объекта, создание материала, настройка, рендер</p>
+    <img src="img/blender-materials.png" alt="Материалы и цвет, готовая работа" width="480" height="270" onerror="this.hidden=true">
+  </article>
+</section>
+</main>
+<footer>
+  <p>trulyfie трюфель, группа WD-2-135, 2026</p>
+  <p>Учебный проект</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
